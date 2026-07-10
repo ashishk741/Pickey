@@ -7,6 +7,7 @@
 //
 
 import Foundation
+import UIKit
 
 struct ScreenSize {
     static let SCREEN_WIDTH         = UIScreen.main.bounds.size.width
@@ -40,11 +41,11 @@ let kGoogleSignInKey          = "459176912260-s7s7im0ro54nlhhcbf322h6d9lcu5jr4.a
 
 //"329771554237-97f5dlhf2svamvtmm82k8blu6vko8fha.apps.googleusercontent.com"
 
-let kGoogleApiKey             = "AIzaSyBVNnZB5zIwA8_YBhr0GvLRIZtwFaTG8lA"  //Epic google place id
+let kGoogleApiKey             = "AIzaSyB2ci75I_EnGeirpaCVq-cyjU5z_ZnWpp8"  //Epic google place id
 
 //"AIzaSyAb9bLMt_qihfdTpDKD4FcwD3lFXRIUe1E"
 //"AIzaSyCd0-X6yyKlDn2aox4i1yVKAUBCxU3EVNk"
-let kAppName                  = "Home Pad"
+let kAppName                  = "Picky"
 
 //MARK:- LocalHost URL
 

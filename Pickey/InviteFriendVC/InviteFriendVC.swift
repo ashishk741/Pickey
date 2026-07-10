@@ -10,21 +10,28 @@ import UIKit
 
 class InviteFriendVC: UIViewController {
 
-    override func viewDidLoad() {
+    //MARK:- Outlets and Variables/Objects..............
+    @IBOutlet weak var lblCode: UILabel!
+    @IBOutlet weak var lblBalance: UILabel!
+    @IBOutlet weak var lblReferAndEarn: UILabel!
+    @IBOutlet weak var ViewCode: UIView!
+    
+    //MARK:- System Defined Methods............
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
 
-        // Do any additional setup after loading the view.
+       // ViewCode.addDashedBorder(UIColor.init(red: 184/255.0, green: 184/255.0, blue: 184/255.0, alpha: 1.0), withWidth: 2, cornerRadius: 5, dashPattern: [6,3])
     }
     
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+     //MARK:- UIButton Actions..............
+    @IBAction func btnBack(_ sender: UIButton)
+    {
+        
     }
-    */
-
+    
+    @IBAction func btnShare(_ sender: UIButton)
+    {
+        
+    }
 }

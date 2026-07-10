@@ -10,6 +10,10 @@ import UIKit
 
 class AccountTblCell: UITableViewCell {
 
+    @IBOutlet weak var Switch: UISwitch!
+    @IBOutlet weak var btnRight: UIButton!
+    @IBOutlet weak var imgTitle: UIImageView!
+    @IBOutlet weak var lblTitle: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

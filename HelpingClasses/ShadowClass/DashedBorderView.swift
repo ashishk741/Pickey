@@ -11,10 +11,10 @@ import UIKit
 
 class DashedBorderView: UIView {
     
-    @IBInspectable var cornerRadius: CGFloat = 5
+    @IBInspectable var cornerRadius: CGFloat = 10
     @IBInspectable var borderColor: UIColor = UIColor.init(red: 184/255.0, green: 184/255.0, blue: 184/255.0, alpha: 1.0)
-    @IBInspectable var dashPaintedSize: Int = 6
-    @IBInspectable var dashUnpaintedSize: Int = 3
+    @IBInspectable var dashPaintedSize: Int = 4
+    @IBInspectable var dashUnpaintedSize: Int = 2
     
     let dashedBorder = CAShapeLayer()
     
@@ -44,7 +44,7 @@ class DashedBorderView: UIView {
         dashedBorder.lineDashPattern = [NSNumber(value: dashPaintedSize), NSNumber(value: dashUnpaintedSize)]
         dashedBorder.fillColor = nil
         dashedBorder.cornerRadius = cornerRadius
-        dashedBorder.lineWidth = 1.5
+        dashedBorder.lineWidth = 1
         dashedBorder.path = UIBezierPath(rect: self.bounds).cgPath
         dashedBorder.frame = self.bounds
     }

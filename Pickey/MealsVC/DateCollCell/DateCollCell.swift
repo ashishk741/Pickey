@@ -10,6 +10,8 @@ import UIKit
 
 class DateCollCell: UICollectionViewCell {
 
+    @IBOutlet weak var lblDate: UILabel!
+    @IBOutlet weak var lblWeekDayName: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

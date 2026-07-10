@@ -10,21 +10,36 @@ import UIKit
 
 class WelComeVC: UIViewController {
 
-    override func viewDidLoad() {
+   
+    
+    //MARK:- System Defined Methods............
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
+        
+       
     }
     
+    //MARK:- UIButton Actions..............
+    @IBAction func btnGetStarted(_ sender: UIButton)
+    {
+        print("start")
+//        let vc = SignInVC()
+//        self.navigationController?.present(vc, animated: true, completion: nil)
+        guard let vc = storyboard?.instantiateViewController(withIdentifier: "SignInVC") as? SignInVC else {
+            return
+        }
 
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+        present(vc, animated: true)
     }
-    */
-
+    
+    @IBAction func btnLogin(_ sender: UIButton)
+    {
+        print("start_Login")
+    }
+    
+  
 }
+
+
+

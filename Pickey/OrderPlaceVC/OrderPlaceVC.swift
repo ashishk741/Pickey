@@ -35,7 +35,7 @@ class OrderPlaceVC: UIViewController,UITableViewDelegate,UITableViewDataSource {
          return 1
         }
         else if section == 1{//Ordercell
-            return 5
+            return 3
         }
         else //orderdetails
         {
@@ -70,7 +70,7 @@ class OrderPlaceVC: UIViewController,UITableViewDelegate,UITableViewDataSource {
             return 52
         }
         else{
-            return 250
+            return 170
             }
         }
     

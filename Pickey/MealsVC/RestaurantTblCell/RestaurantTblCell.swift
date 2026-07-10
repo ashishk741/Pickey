@@ -10,6 +10,17 @@ import UIKit
 
 class RestaurantTblCell: UITableViewCell {
 
+    @IBOutlet weak var btnMoreDetails: UIButton!
+    @IBOutlet weak var btnOrderNow: UIButton!
+    @IBOutlet weak var lblReview: UILabel!
+    @IBOutlet weak var RatingView: FloatRatingView!
+    @IBOutlet weak var ViewGF: UIView!
+    @IBOutlet weak var ViewDF: UIView!
+    @IBOutlet weak var ViewSF: UIView!
+    @IBOutlet weak var TblRestaurantMenu: UITableView!
+    @IBOutlet weak var lblTime: UILabel!
+    @IBOutlet weak var lblRestaurantName: UILabel!
+    @IBOutlet weak var imgRestaurant: UIView!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

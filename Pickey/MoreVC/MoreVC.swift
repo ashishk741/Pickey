@@ -8,23 +8,33 @@
 
 import UIKit
 
-class MoreVC: UIViewController {
-
-    override func viewDidLoad() {
+class MoreVC: UIViewController, UITableViewDelegate, UITableViewDataSource {
+    
+    
+    var arrTitle = ["Manage Address", "Payment Method", "Reward / Loyalty Program", "Region & Languages", "Notification Settings", "Edit Profile", "Chnage Password",]
+    
+    var arrImages = [UIImage.init(named: "manage_address"), UIImage.init(named: "manage_payment"), UIImage.init(named: "rewards"), UIImage.init(named: "language"), UIImage.init(named: "notification"), UIImage.init(named: "edit_profile"), UIImage.init(named: "change_password")]
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
+        
     }
     
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    
+    func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
+        return arrTitle.count
     }
-    */
-
+    
+    func tableView(_ tableView: UITableView, cellForRowAt indexPath: IndexPath) -> UITableViewCell
+    {
+        let cell = tableView.dequeueReusableCell(withIdentifier: "MoreTblCell") as! MoreTblCell
+        cell.lblTitle.text = arrTitle[indexPath.row]
+        cell.imgTitle.image = arrImages[indexPath.row]
+        
+        return cell
+    }
+    
+    func tableView(_ tableView: UITableView, heightForRowAt indexPath: IndexPath) -> CGFloat {
+        return 50
+    }
 }

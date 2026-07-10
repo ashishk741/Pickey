@@ -10,6 +10,11 @@ import UIKit
 
 class ManageTblCell: UITableViewCell {
 
+    @IBOutlet weak var btnTickRight: UIButton!
+    @IBOutlet weak var btnClose: UIButton!
+    @IBOutlet weak var btnEdit: UIButton!
+    @IBOutlet weak var lblAddress: UILabel!
+    @IBOutlet weak var lblTitle: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

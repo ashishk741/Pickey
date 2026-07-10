@@ -10,6 +10,10 @@ import UIKit
 
 class MoreTblCell: UITableViewCell {
 
+    @IBOutlet weak var btnRight: UIButton!
+    @IBOutlet weak var lblTitle: UILabel!
+    @IBOutlet weak var imgTitle: UIImageView!
+    
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

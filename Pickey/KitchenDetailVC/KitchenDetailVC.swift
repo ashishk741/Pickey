@@ -19,7 +19,7 @@ class KitchenDetailVC: UIViewController, UITableViewDataSource, UITableViewDeleg
         
         btnPay.layer.cornerRadius = 5
         btnPay.layer.borderWidth = 0.7
-        btnPay.borderColor = UIColor.red
+        btnPay.layer.borderColor = UIColor.red.cgColor
 
         viewBtnPay.layer.shadowColor = UIColor.gray.cgColor
         viewBtnPay.layer.shadowOpacity = 0.6

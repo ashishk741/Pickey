@@ -10,6 +10,7 @@ import UIKit
 
 class CouponTblCell: UITableViewCell {
 
+    @IBOutlet weak var lblCouponTitle: UILabel!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

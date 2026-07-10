@@ -9,22 +9,37 @@
 import UIKit
 
 class ProfileVC: UIViewController {
-
-    override func viewDidLoad() {
+    
+    //MARK:- Outlets and Variables/Objects..............
+    @IBOutlet weak var ViewProfile: UIView!
+    @IBOutlet weak var imgProfile: UIImageView!
+    @IBOutlet weak var imgCover: UIImageView!
+    @IBOutlet weak var scrollView: UIScrollView!
+    @IBOutlet weak var lblName: UILabel!
+    @IBOutlet weak var lblAddress: UILabel!
+    @IBOutlet weak var txtMobileNo: UITextField!
+    @IBOutlet weak var txtEmail: UITextField!
+    
+    //MARK:- System Defined Methods............
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
 
-        // Do any additional setup after loading the view.
+        ViewProfile.layer.cornerRadius = ViewProfile.frame.height/2
+        imgProfile.layer.cornerRadius = imgProfile.frame.height/2
+        self.blurEffect(Image: imgCover)
+        
+        addInputAccessoryForTextFields(textFields: [txtEmail, txtMobileNo], dismissable: true, previousNextable: true)
     }
     
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    //MARK:- UIButton Actions..............
+    @IBAction func btnBack(_ sender: UIButton)
+    {
+        
     }
-    */
-
+    
+    @IBAction func btnChangePassword(_ sender: UIButton)
+    {
+        
+    }
 }

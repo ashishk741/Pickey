@@ -15,9 +15,12 @@ import Photos
 typealias addressCompletion = (_: String) -> Void
 
 private var AssociatedObjectHandle: UInt8 = 0
+var context = CIContext(options: nil)
 
-// MARK: - Used to scale UIImages
-extension UIImage {
+// MARK: - Used to scale UIImages use for exact size of image (line no. 42)
+extension UIImage
+{
+    
     func scaleTo(_ newSize: CGSize) -> UIImage {
         UIGraphicsBeginImageContextWithOptions(newSize, false, 0.0)
         self.draw(in: CGRect(x: 0, y: 0, width: newSize.width, height: newSize.height))
@@ -33,6 +36,8 @@ extension UIViewController {
     {
         return UIApplication.shared.delegate as! AppDelegate
     }
+    
+    
 
     func navigationBarWithBackButton(strTitle : String, leftbuttonImageName : String)
     {
@@ -60,6 +65,23 @@ extension UIViewController {
     {
         self.view.endEditing(true)
         self.navigationController?.popViewController(animated: true)
+    }
+    
+    func blurEffect(Image: UIImageView) {
+        
+        let currentFilter = CIFilter(name: "CIGaussianBlur")
+        let beginImage = CIImage(image: Image.image!)
+        currentFilter!.setValue(beginImage, forKey: kCIInputImageKey)
+        currentFilter!.setValue(4, forKey: kCIInputRadiusKey)
+        
+        let cropFilter = CIFilter(name: "CICrop")
+        cropFilter!.setValue(currentFilter!.outputImage, forKey: kCIInputImageKey)
+        cropFilter!.setValue(CIVector(cgRect: beginImage!.extent), forKey: "inputRectangle")
+        
+        let output = cropFilter!.outputImage
+        let cgimg = context.createCGImage(output!, from: output!.extent)
+        let processedImage = UIImage(cgImage: cgimg!)
+        Image.image = processedImage
     }
     
     func addInputAccessoryForTextFields(textFields: [UITextField], dismissable: Bool = true, previousNextable: Bool = false)
@@ -160,7 +182,7 @@ extension UIViewController {
         let passwordTest = NSPredicate(format: "SELF MATCHES %@", "^(?=.*[a-z])(?=.*[A-Z])(?=.*\\d)(?=.*[d$@$!%*?&#])[A-Za-z\\dd$@$!%*?&#]{8,}")
         return passwordTest.evaluate(with: testStr)
     }
-    
+ /*
     func showActivity(text : String)
     {
         let viewTemp = activityView()
@@ -200,7 +222,7 @@ extension UIViewController {
         }
     }
     
-    
+  */
     func onShowAlertController(title : String?,message : String?)
     {
         let alertVC = UIAlertController(title: "", message: message, preferredStyle: .alert)
@@ -354,6 +376,7 @@ extension UIViewController {
     }
 }
 
+/*
 
 class activityView: UIView
 {
@@ -393,3 +416,5 @@ class activityView: UIView
         self.addSubview(objAJProgressView)
 }
 }
+ */
+

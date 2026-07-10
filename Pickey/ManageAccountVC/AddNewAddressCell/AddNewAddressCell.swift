@@ -10,6 +10,7 @@ import UIKit
 
 class AddNewAddressCell: UITableViewCell {
 
+    @IBOutlet weak var btnAddress: UIButton!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code

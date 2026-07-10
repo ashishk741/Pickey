@@ -10,21 +10,42 @@ import UIKit
 
 class SignInVC: UIViewController {
 
-    override func viewDidLoad() {
+    //MARK:- Outlets and Variables/Objects..............
+    @IBOutlet weak var txtEmail: UITextField!
+    @IBOutlet weak var txtPassword: UITextField!
+    @IBOutlet weak var btnRememberMe: UIButton!
+    
+    //MARK:- System Defined Methods............
+    override func viewDidLoad()
+    {
         super.viewDidLoad()
-
-        // Do any additional setup after loading the view.
+        
+        addInputAccessoryForTextFields(textFields: [txtEmail, txtPassword], dismissable: true, previousNextable: true)
     }
     
-
-    /*
-    // MARK: - Navigation
-
-    // In a storyboard-based application, you will often want to do a little preparation before navigation
-    override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
-        // Get the new view controller using segue.destination.
-        // Pass the selected object to the new view controller.
+    //MARK:- UIButton Actions..............
+    @IBAction func btnBack(_ sender: UIButton)
+    {
+        
     }
-    */
-
+    
+    @IBAction func btnRememberMe(_ sender: UIButton)
+    {
+        
+    }
+    
+    @IBAction func btnLogin(_ sender: UIButton)
+    {
+        
+    }
+    
+    @IBAction func btnSignup(_ sender: UIButton)
+    {
+        
+    }
+    
+    @IBAction func btnForgotPassword(_ sender: UIButton)
+    {
+        
+    }
 }

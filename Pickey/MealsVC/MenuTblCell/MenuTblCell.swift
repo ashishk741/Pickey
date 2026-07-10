@@ -10,6 +10,9 @@ import UIKit
 
 class MenuTblCell: UITableViewCell {
 
+    @IBOutlet weak var lblWeight: UILabel!
+    @IBOutlet weak var lblDishName: UILabel!
+    @IBOutlet weak var imgDish: UIImageView!
     override func awakeFromNib() {
         super.awakeFromNib()
         // Initialization code
