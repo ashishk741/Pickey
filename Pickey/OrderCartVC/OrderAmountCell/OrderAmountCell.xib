@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="14490.70" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_1" orientation="portrait">
+        <adaptation id="fullscreen"/>
+    </device>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="14490.49"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <customFonts key="customFonts">
+        <array key="POPPINS-MEDIUM.TTF">
+            <string>Poppins-Medium</string>
+        </array>
+        <array key="POPPINS-REGULAR.TTF">
+            <string>Poppins-Regular</string>
+        </array>
+    </customFonts>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" rowHeight="145" id="KGk-i7-Jjw" customClass="OrderAmountCell" customModule="Pickey" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="140"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="KGk-i7-Jjw" id="H2p-sc-9uM">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="139.5"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="JDr-b2-qTi" customClass="ShadowView" customModule="Pickey" customModuleProvider="target">
+                        <rect key="frame" x="12" y="6" width="296" height="125"/>
+                        <subviews>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Set Menu of Cheesy Potato Soup, Thai Steamed Fish and Ultimate Gooey Broowine * 1" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="w5W-V4-8hM">
+                                <rect key="frame" x="11" y="14" width="178" height="44.5"/>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="9"/>
+                                <color key="textColor" red="0.54509803921568623" green="0.5490196078431373" blue="0.55294117647058827" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="$25" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="pfm-d5-a14">
+                                <rect key="frame" x="239" y="16" width="43" height="15"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="43" id="29B-2W-uY0"/>
+                                    <constraint firstAttribute="height" relation="greaterThanOrEqual" constant="10" id="2S0-ia-yNE"/>
+                                    <constraint firstAttribute="height" constant="15" id="VUV-48-w5t"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="9"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0039215686269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Free" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="JWF-kg-z59">
+                                <rect key="frame" x="265.5" y="75" width="17.5" height="10"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="10" id="o6m-xj-QRZ"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="8"/>
+                                <color key="textColor" red="0.0" green="0.0" blue="0.0039215686269999999" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Delivery" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="yra-xB-vaG">
+                                <rect key="frame" x="11" y="70.5" width="43" height="13"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="13" id="9mb-Bi-Mzc"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Regular" family="Poppins" pointSize="11"/>
+                                <color key="textColor" red="0.54509803921568623" green="0.5490196078431373" blue="0.55294117647058827" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Syv-h3-Gbg">
+                                <rect key="frame" x="3" y="94" width="290" height="2"/>
+                                <color key="backgroundColor" red="0.96470588235294119" green="0.96862745098039216" blue="0.97254901960784312" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="2" id="TZR-Qo-fKa"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="TOTAL AMOUNT" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Py9-G7-3h6">
+                                <rect key="frame" x="11" y="106" width="77" height="11"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="11" id="xlF-cG-Y4u"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="10"/>
+                                <nil key="textColor"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" misplaced="YES" text="$25" textAlignment="right" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="b9q-Ki-AV1">
+                                <rect key="frame" x="244" y="104" width="39" height="15"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="15" id="0Au-jj-Qmv"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" name="Poppins-Medium" family="Poppins" pointSize="14"/>
+                                <color key="textColor" red="0.88627450980392153" green="0.20784313725490194" blue="0.0039215686274509803" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                        </subviews>
+                        <color key="backgroundColor" red="0.99607843137254903" green="1" blue="1" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                        <constraints>
+                            <constraint firstItem="JWF-kg-z59" firstAttribute="top" secondItem="pfm-d5-a14" secondAttribute="bottom" constant="44" id="1tx-Cr-qai"/>
+                            <constraint firstItem="yra-xB-vaG" firstAttribute="top" secondItem="w5W-V4-8hM" secondAttribute="bottom" constant="12" id="5qN-JS-ufh"/>
+                            <constraint firstItem="yra-xB-vaG" firstAttribute="leading" secondItem="JDr-b2-qTi" secondAttribute="leading" constant="11" id="8AX-TR-HBM"/>
+                            <constraint firstItem="Syv-h3-Gbg" firstAttribute="leading" secondItem="JDr-b2-qTi" secondAttribute="leading" constant="3" id="E8d-eA-E7L"/>
+                            <constraint firstItem="Py9-G7-3h6" firstAttribute="leading" secondItem="JDr-b2-qTi" secondAttribute="leading" constant="11" id="JT7-TD-ghE"/>
+                            <constraint firstAttribute="trailing" secondItem="pfm-d5-a14" secondAttribute="trailing" constant="14" id="KEw-gR-Eg3"/>
+                            <constraint firstAttribute="trailing" secondItem="b9q-Ki-AV1" secondAttribute="trailing" constant="13" id="RGY-Br-emt"/>
+                            <constraint firstItem="b9q-Ki-AV1" firstAttribute="top" secondItem="Syv-h3-Gbg" secondAttribute="bottom" constant="8" id="UIA-Yw-BYU"/>
+                            <constraint firstItem="pfm-d5-a14" firstAttribute="leading" secondItem="w5W-V4-8hM" secondAttribute="trailing" constant="50" id="WJp-g4-uSm"/>
+                            <constraint firstAttribute="trailing" secondItem="Syv-h3-Gbg" secondAttribute="trailing" constant="3" id="j0A-BN-aok"/>
+                            <constraint firstItem="w5W-V4-8hM" firstAttribute="top" secondItem="JDr-b2-qTi" secondAttribute="top" constant="14" id="lcg-Tf-5gM"/>
+                            <constraint firstItem="pfm-d5-a14" firstAttribute="top" secondItem="JDr-b2-qTi" secondAttribute="top" constant="16" id="n7K-0K-SaB"/>
+                            <constraint firstAttribute="trailing" secondItem="JWF-kg-z59" secondAttribute="trailing" constant="13" id="rjP-dE-IyI"/>
+                            <constraint firstItem="w5W-V4-8hM" firstAttribute="leading" secondItem="JDr-b2-qTi" secondAttribute="leading" constant="11" id="tzb-cY-QDh"/>
+                            <constraint firstItem="Py9-G7-3h6" firstAttribute="top" secondItem="Syv-h3-Gbg" secondAttribute="bottom" constant="10" id="ud6-MK-7fR"/>
+                            <constraint firstItem="Syv-h3-Gbg" firstAttribute="top" secondItem="JWF-kg-z59" secondAttribute="bottom" constant="9" id="xPW-sY-hEG"/>
+                        </constraints>
+                        <userDefinedRuntimeAttributes>
+                            <userDefinedRuntimeAttribute type="number" keyPath="cornerRadius">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="borderWidth">
+                                <real key="value" value="1"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="color" keyPath="borderColor">
+                                <color key="value" red="0.87450980389999999" green="0.87843137250000003" blue="0.88235294119999996" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowRadius">
+                                <real key="value" value="3"/>
+                            </userDefinedRuntimeAttribute>
+                            <userDefinedRuntimeAttribute type="number" keyPath="shadowOpacity">
+                                <real key="value" value="-3"/>
+                            </userDefinedRuntimeAttribute>
+                        </userDefinedRuntimeAttributes>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="trailing" secondItem="JDr-b2-qTi" secondAttribute="trailing" constant="12" id="6jQ-7T-cwf"/>
+                    <constraint firstItem="JDr-b2-qTi" firstAttribute="top" secondItem="H2p-sc-9uM" secondAttribute="top" constant="6" id="DI4-Sx-6Gs"/>
+                    <constraint firstItem="JDr-b2-qTi" firstAttribute="leading" secondItem="H2p-sc-9uM" secondAttribute="leading" constant="12" id="dGZ-OS-rJy"/>
+                    <constraint firstAttribute="bottom" secondItem="JDr-b2-qTi" secondAttribute="bottom" constant="8.5" id="h8V-vT-Pxy"/>
+                </constraints>
+            </tableViewCellContentView>
+            <color key="backgroundColor" red="0.96078431372549022" green="0.97254901960784312" blue="0.97647058823529409" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
+            <viewLayoutGuide key="safeArea" id="njF-e1-oar"/>
+            <point key="canvasLocation" x="-88.405797101449281" y="131.91964285714286"/>
+        </tableViewCell>
+    </objects>
+</document>
